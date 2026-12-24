@@ -1,0 +1,9 @@
+[
+ [["How much does Atlas cost?",1,false],["طب وبتشمل كام مستخدم؟",2,true],["And support?",3,true],["What is its cancellation deadline?",7,true],["ومين مديرها؟",null,true]],
+ [["سعر باقة نور كام؟",4,false],["How many users does it include?",5,true],["والدعم؟",6,true],["When does it renew?",8,true],["How much does Atlas cost?",1,false],["What is its postal address?",null,true]],
+ [["How much is the Nova plan?",null,false],["How many users does it include?",null,false]],
+ [["How much does Atlas cost?",1,false],["What about Noor?",4,true],["And support?",6,true],["Does it include free shipping?",null,true]],
+ [["ما عدد مستخدمي باقة نور؟",5,false],["طب سعرها؟",4,true],["How much does Atlas cost?",1,false],["What is the refund period?",null,false]],
+ [["What is the price?",null,false],["والدعم؟",null,false]],
+ [["سعر باقة نور كام؟",4,false],["سؤال جديد: سعر الاشتراك كام؟",null,false],["How many users does it include?",null,false]]
+]

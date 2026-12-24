@@ -1,0 +1,240 @@
+[
+  {
+    "file": "beta-store.csv",
+    "question": "بعنا بكام في الربع الثالث 2026؟",
+    "expected": 439650,
+    "actual": 439650,
+    "pass_check": true,
+    "reply": "إجمالي المبيعات · 4,396.50 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "What should I promote?",
+    "expected": [
+      "Matcha",
+      214650,
+      122575
+    ],
+    "actual": [
+      "Matcha",
+      214650,
+      122575
+    ],
+    "pass_check": true,
+    "reply": "Candidate to test · Matcha",
+    "seconds": 0.0,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "طب واتساب بس؟",
+    "expected": 195100,
+    "actual": 195100,
+    "pass_check": true,
+    "reply": "إجمالي المبيعات · 1,951.00 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "And gross profit?",
+    "expected": 109025,
+    "actual": 109025,
+    "pass_check": true,
+    "reply": "Gross profit · 1,090.25 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "طيب وانستا بس؟",
+    "expected": 118100,
+    "actual": 118100,
+    "pass_check": true,
+    "reply": "مجمل الربح · 1,181.00 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "Total sales",
+    "expected": 449650,
+    "actual": 449650,
+    "pass_check": true,
+    "reply": "Total sales · 4,496.50 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "مجمل ربحنا كام",
+    "expected": 223125,
+    "actual": 223125,
+    "pass_check": true,
+    "reply": "مجمل الربح · 2,231.25 EGP",
+    "seconds": 0.01,
+    "route": "computed"
+  },
+  {
+    "file": "beta-store.csv",
+    "question": "احسب العائد على الإنفاق الإعلاني ROAS",
+    "expected": null,
+    "actual": null,
+    "pass_check": true,
+    "reply": "ملف المبيعات ما بيحددش الإنفاق الإعلاني ولا الإيراد المنسوب للإعلان. مقدرش أحسب العائد أو أحدد ميزانية منه.",
+    "seconds": 0.01,
+    "route": "clarify"
+  },
+  {
+    "file": "beta-studio.docx",
+    "question": "Vega price",
+    "expected": 2,
+    "actual": 2,
+    "pass_check": true,
+    "reply": "The Vega class price is 860 EGP.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "beta-studio.docx",
+    "question": "When does registration close?",
+    "expected": 3,
+    "actual": 3,
+    "pass_check": true,
+    "reply": "Vega registration closes on 6 October.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "beta-studio.docx",
+    "question": "باقة Sarah بكام؟",
+    "expected": 4,
+    "actual": 4,
+    "pass_check": true,
+    "reply": "باقة سارة | سعر الاشتراك ٣٥٠ جنيه",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "beta-studio.docx",
+    "question": "والدعم؟",
+    "expected": 5,
+    "actual": 5,
+    "pass_check": true,
+    "reply": "دعم باقة سارة | عبر البريد الإلكتروني فقط",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "beta-studio.docx",
+    "question": "What is the Vega phone number?",
+    "expected": null,
+    "actual": null,
+    "pass_check": true,
+    "reply": "No single confirmed answer. Review the passages or narrow your question.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "studio.txt",
+    "question": "What is the Orion workshop price?",
+    "expected": 1,
+    "actual": 1,
+    "pass_check": true,
+    "reply": "The Orion workshop price is 450 EGP.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "studio.txt",
+    "question": "ورشة Maryam بكام؟",
+    "expected": 4,
+    "actual": 4,
+    "pass_check": true,
+    "reply": "سعر ورشة مريم ٧٢٥ جنيه.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "studio.txt",
+    "question": "ورشة مريم هتبدأ إمتى؟",
+    "expected": 5,
+    "actual": 5,
+    "pass_check": true,
+    "reply": "تبدأ ورشة مريم الساعة الثالثة عصرًا.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "studio.txt",
+    "question": "What is the Orion address?",
+    "expected": null,
+    "actual": null,
+    "pass_check": true,
+    "reply": "No single confirmed answer. Review the passages or narrow your question.",
+    "seconds": 0.01,
+    "route": "excerpt"
+  },
+  {
+    "file": "chat",
+    "question": "اكتب كابشن بالمصري عن شنط للموظفين",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "بتنزل الشغل واللابتوب في إيدك؟ شوف شنطنا واختار اللي يناسب يومك. ابعتلنا للتفاصيل.",
+    "seconds": 0.01,
+    "route": "local"
+  },
+  {
+    "file": "chat",
+    "question": "اكتب إعلان قصير عن كوكيز لطلبة الجامعة",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "عليك الحلو في لَمّة النهارده؟ خد معاك علبة كوكيز. ابعتلنا للتفاصيل.",
+    "seconds": 0.0,
+    "route": "local"
+  },
+  {
+    "file": "chat",
+    "question": "اكتب بوست عن بوكيه ورد للشباب",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "محتار تجيب إيه في الزيارة الجاية؟ اختار بوكيه ورد على ذوقك. ابعتلنا للتفاصيل.",
+    "seconds": 0.0,
+    "route": "local"
+  },
+  {
+    "file": "chat",
+    "question": "اكتب سطر واحد بس بالمصري لإعلان عن قهوة لطلبة الجامعة بدون أي خصومات أو أسعار",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "فاضل شوية على المحاضرة الجاية؟ خدلك بريك مع كوباية قهوة. ابعتلنا نجهّز طلبك.",
+    "seconds": 0.0,
+    "route": "local"
+  },
+  {
+    "file": "chat",
+    "question": "اكتب سطر بالمصري لبراند اسمه Luma بيبيع شمع معطر للبيت. جملة واحدة من غير وعود أو عروض.",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "لو بتحب تغيّر جو البيت، جرّب شمع معطر من Luma للبيت.",
+    "seconds": 20.12,
+    "route": "editorial"
+  },
+  {
+    "file": "chat",
+    "question": "Write one short headline for a pottery studio. No prices or offers.",
+    "expected": "draft",
+    "actual": "draft",
+    "pass_check": true,
+    "reply": "\"Turn Your Clay Into Your Story\"",
+    "seconds": 1.11,
+    "route": "model"
+  }
+]

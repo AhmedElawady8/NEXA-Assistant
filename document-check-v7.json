@@ -1,0 +1,451 @@
+[
+  {
+    "file": "NEXA Project.pdf",
+    "question": "Which social media accounts can a business connect?",
+    "expected": 2,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "seconds": 0.06,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "مين المستخدمين المستهدفين؟",
+    "expected": 1,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      1,
+      3,
+      1
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "What tasks are automated with n8n?",
+    "expected": 2,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "إيه قاعدة البيانات المقترحة؟",
+    "expected": 3,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      3,
+      3,
+      2,
+      3
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "Which tools are used for frontend development?",
+    "expected": 3,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      3,
+      3,
+      3,
+      4
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "Can I import Excel spreadsheets?",
+    "expected": 1,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      1
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "هل المنصة بتدعم الرد على التعليقات؟",
+    "expected": 2,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "seconds": 0.04,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "What business problem does this platform solve?",
+    "expected": 1,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      1,
+      3,
+      1,
+      4
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "What is scheduled for week eight?",
+    "expected": 4,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      4,
+      3
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "إيه اللي هيحصل في الأسبوع السادس؟",
+    "expected": 4,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      4
+    ],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "What is the price of an annual subscription?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "مين المدير التنفيذي للشركة؟",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "What is the company's postal address?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "NEXA Project.pdf",
+    "question": "كام تكلفة الاستضافة الشهرية بالدولار؟",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.03,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "How long do I have to send back an unopened item?",
+    "expected": 2,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      2
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "When will my parcel arrive in Alexandria?",
+    "expected": 3,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      3
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "متى تنتهي صلاحية بطاقة الهدايا؟",
+    "expected": 8,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      8
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "هل ينفع أدفع بتحويل بنكي؟",
+    "expected": 5,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      5
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "What is needed for a damaged package?",
+    "expected": 6,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      6,
+      3
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "ما هدية العضوية المميزة في ديسمبر؟",
+    "expected": 7,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      7,
+      8
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "متى تبدأ خدمة العملاء؟",
+    "expected": 4,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      4
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "كام سعر تذكرة القطار؟",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "Where is the closest branch in London?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "guide.txt",
+    "question": "How much does delivery cost?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "أين تقام ورشة التصوير؟",
+    "expected": 1,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      1
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "What time does the photography session start?",
+    "expected": 1,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      1,
+      4
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "هل لازم أجيب كاميرا؟",
+    "expected": 3,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      3
+    ],
+    "seconds": 0.01,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "كم شخص يقدر يحضر؟",
+    "expected": 2,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      2
+    ],
+    "seconds": 0.01,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "When does registration close?",
+    "expected": 5,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      5
+    ],
+    "seconds": 0.01,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "متى يتم إرسال الشهادات؟",
+    "expected": 4,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      4,
+      1
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "Who can park on site?",
+    "expected": 7,
+    "selected": true,
+    "method": "rules",
+    "rank": 1,
+    "pages": [
+      7
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "What is the instructor's name?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [
+      7
+    ],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "هل يوجد غداء نباتي؟",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.01,
+    "mode": "hybrid"
+  },
+  {
+    "file": "events.txt",
+    "question": "How much is the entry fee?",
+    "expected": null,
+    "selected": false,
+    "method": null,
+    "rank": null,
+    "pages": [],
+    "seconds": 0.02,
+    "mode": "hybrid"
+  }
+]

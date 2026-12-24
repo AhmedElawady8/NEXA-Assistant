@@ -1,0 +1,62 @@
+const {chromium}=require('playwright')
+const assert=require('node:assert/strict')
+;(async()=>{
+ const b=await chromium.launch({headless:true})
+ const p=await b.newPage({viewport:{width:1280,height:800}})
+ const errors=[]
+ let id
+ p.on('pageerror',e=>errors.push(String(e)))
+ try{
+  p.setDefaultTimeout(120000)
+  await p.goto('http://127.0.0.1:18766')
+  await p.locator('#model').filter({hasText:'Qwen'}).waitFor({state:'attached'})
+  const started=p.waitForResponse(r=>new URL(r.url()).pathname==='/new')
+  await p.click('#free')
+  id=(await (await started).json()).id
+  async function send(q){
+   const reply=p.waitForResponse(r=>new URL(r.url()).pathname==='/ask/'+id)
+   await p.fill('#q',q)
+   await p.press('#q','Enter')
+   const r=await (await reply).json()
+   console.log(r.status,r.answer)
+   assert.equal(r.status,'draft')
+   await p.locator('.response').filter({hasText:r.answer}).last().waitFor()
+   return r
+  }
+  const a=await send('اكتب إعلان بالمصري عن صندوق كتب من PageDrop. السعر ١٦٠ جنيه. اذكر السعر.')
+  assert(a.answer.includes('١٦٠ جنيه'))
+  await p.reload()
+  await p.locator('nav .row[data-chat-id="'+id+'"] button').first().click()
+  const r=await send('شيل السعر وخليهم يبعتوا رسالة')
+  assert.equal(r.context,a.id)
+  assert(!r.answer.includes('١٦٠'))
+  assert(r.answer.includes('PageDrop'))
+  assert.match(r.answer,/رسالة|بعت|راسل/)
+  await p.setViewportSize({width:360,height:780})
+  const last=p.locator('.response').last()
+  await last.locator('summary').click()
+  assert.match(await last.textContent(),/دون سعر/)
+  assert(!(await last.textContent()).includes('١٦٠'))
+  assert(await p.evaluate(()=>document.querySelector('#scroll').scrollWidth<=document.querySelector('#scroll').clientWidth))
+  await p.screenshot({path:'local/phase9-mobile.png'})
+  await p.check('#draftOnly')
+  const reply=p.waitForResponse(r=>new URL(r.url()).pathname==='/ask/'+id)
+  await p.fill('#q','اكتب كابشن بالمصري عن كارت معايدة من «كلمة حلوة» لعيد الأم. بلاش وعود.')
+  await p.press('#q','Enter')
+  const response=await reply
+  assert.equal(response.request().postDataJSON().allow_templates,false)
+  const strict=await response.json()
+  assert(['draft','clarify'].includes(strict.status))
+  assert(!['editorial','local'].includes(strict.copy_source))
+  console.log('No fallback',strict.status,strict.answer)
+  await p.setViewportSize({width:1360,height:860})
+  await p.click('#language')
+  await p.getByText('Write without fallback templates').waitFor()
+  assert(await p.isChecked('#draftOnly'))
+  assert.deepEqual(errors,[])
+  console.log('PASS model name, persisted revision, removed price, mobile memory details')
+ }finally{
+  if(id)await p.request.delete('http://127.0.0.1:18766/chats/'+id,{headers:{'x-nexa':'1'}})
+  await b.close()
+ }
+})()

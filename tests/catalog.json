@@ -1,0 +1,7 @@
+[
+ [["سعر Pixel كام؟",3,false],["And the warranty?",2,true],["طب الشحن؟",4,true],["Does it have a discount?",null,true]],
+ [["كام سعر كاميرا سما؟",6,false],["How long is its warranty?",5,true],["والدعم؟",7,true],["What is its phone number?",null,true]],
+ [["How much is Pixel?",3,false],["What about camera سما?",6,true],["And shipping?",8,true],["New question: Pixel warranty",2,false]],
+ [["مين مدير Pixel؟",null,false],["What is its address?",null,false]],
+ [["سعر كاميرا سما",6,false],["طب الضمان؟",5,true],["How much is Solar?",null,false],["And support?",null,false]]
+]

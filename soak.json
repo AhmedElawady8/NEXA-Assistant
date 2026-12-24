@@ -1,0 +1,200 @@
+{
+  "target_s": 600,
+  "gpu_idle": 170,
+  "errors": [],
+  "snapshots": [
+    {
+      "seconds": 5.49,
+      "cycles": 1,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 32768
+    },
+    {
+      "seconds": 31.74,
+      "cycles": 17,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 73728
+    },
+    {
+      "seconds": 61.12,
+      "cycles": 35,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 118784
+    },
+    {
+      "seconds": 90.9,
+      "cycles": 53,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 155648
+    },
+    {
+      "seconds": 120.71,
+      "cycles": 71,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 200704
+    },
+    {
+      "seconds": 150.76,
+      "cycles": 89,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 237568
+    },
+    {
+      "seconds": 181.45,
+      "cycles": 107,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 286720
+    },
+    {
+      "seconds": 211.21,
+      "cycles": 125,
+      "gpu_mib": 1500,
+      "errors": 0,
+      "db_bytes": 331776
+    },
+    {
+      "seconds": 241.3,
+      "cycles": 143,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 368640
+    },
+    {
+      "seconds": 272.91,
+      "cycles": 160,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 409600
+    },
+    {
+      "seconds": 301.17,
+      "cycles": 176,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 446464
+    },
+    {
+      "seconds": 330.55,
+      "cycles": 194,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 487424
+    },
+    {
+      "seconds": 361.7,
+      "cycles": 213,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 528384
+    },
+    {
+      "seconds": 391.92,
+      "cycles": 231,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 573440
+    },
+    {
+      "seconds": 421.31,
+      "cycles": 248,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 614400
+    },
+    {
+      "seconds": 451.3,
+      "cycles": 266,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 655360
+    },
+    {
+      "seconds": 480.87,
+      "cycles": 284,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 696320
+    },
+    {
+      "seconds": 510.95,
+      "cycles": 302,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 741376
+    },
+    {
+      "seconds": 541.81,
+      "cycles": 321,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 782336
+    },
+    {
+      "seconds": 571.93,
+      "cycles": 339,
+      "gpu_mib": 1508,
+      "errors": 0,
+      "db_bytes": 827392
+    }
+  ],
+  "ready_s": 15.88,
+  "duration_s": 600.01,
+  "cycles": 356,
+  "checks": {
+    "sales": {
+      "n": 356,
+      "p50_ms": 53.0,
+      "p95_ms": 102.7,
+      "max_ms": 227.2
+    },
+    "source": {
+      "n": 356,
+      "p50_ms": 63.9,
+      "p95_ms": 145.8,
+      "max_ms": 411.9
+    },
+    "plan": {
+      "n": 356,
+      "p50_ms": 51.4,
+      "p95_ms": 116.6,
+      "max_ms": 300.3
+    },
+    "lifecycle": {
+      "n": 356,
+      "p50_ms": 110.8,
+      "p95_ms": 254.7,
+      "max_ms": 518.5
+    },
+    "generation": {
+      "n": 20,
+      "p50_ms": 510.1,
+      "p95_ms": 1180.4,
+      "max_ms": 5362.7
+    }
+  },
+  "saved": [
+    356,
+    356,
+    356
+  ],
+  "rss_peak_mib": 774.2,
+  "rss_by_minute_mib": [
+    250.6,
+    216.6,
+    95.3,
+    68.6,
+    52.0,
+    70.6,
+    53.4,
+    51.1,
+    53.4,
+    69.7
+  ]
+}

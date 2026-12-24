@@ -1,0 +1,213 @@
+[
+  {
+    "file": "audit8.csv",
+    "q": "How much did we sell in September 2026?",
+    "lang": "en",
+    "expected": 48900,
+    "actual": 48900,
+    "answer": "Total sales · 489.00 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "audit8.csv",
+    "q": "And gross profit?",
+    "lang": "en",
+    "expected": 18225,
+    "actual": 18225,
+    "answer": "Gross profit · 182.25 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "audit8.csv",
+    "q": "طب واتساب بس؟",
+    "lang": "ar",
+    "expected": 9025,
+    "actual": 9025,
+    "answer": "مجمل الربح · 90.25 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "audit8.csv",
+    "q": "Total sales",
+    "lang": "en",
+    "expected": 98900,
+    "actual": 98900,
+    "answer": "Total sales · 989.00 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "audit8.csv",
+    "q": "مجمل الربح كام؟",
+    "lang": "ar",
+    "expected": 23100,
+    "actual": 23100,
+    "answer": "مجمل الربح · 231.00 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "Harbor monthly price?",
+    "lang": "en",
+    "expected": 1,
+    "actual": 1,
+    "answer": "The Harbor plan costs 145 EGP per month.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "طب كام مقعد؟",
+    "lang": "ar",
+    "expected": 2,
+    "actual": 2,
+    "answer": "Harbor includes 9 seats.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "How can I contact support?",
+    "lang": "en",
+    "expected": 3,
+    "actual": 3,
+    "answer": "Harbor support is by telephone only.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "سعر دورة ضحى كام؟",
+    "lang": "ar",
+    "expected": 4,
+    "actual": 4,
+    "answer": "سعر دورة ضحى ٦٨٠ جنيه.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "وامتى بتبدأ؟",
+    "lang": "ar",
+    "expected": 5,
+    "actual": 5,
+    "answer": "تبدأ دورة ضحى يوم ١٨ نوفمبر.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "audit8.txt",
+    "q": "Is a certificate included?",
+    "lang": "en",
+    "expected": null,
+    "actual": null,
+    "answer": "No single confirmed answer. Review the passages or narrow your question.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن حزام جلد من «خطوة» للناس اللي بتلبس كلاسيك.",
+    "lang": "ar",
+    "expected": [
+      "خطوة",
+      "حزام جلد",
+      "كلاسيك"
+    ],
+    "actual": [],
+    "answer": "بتلبس كلاسيك؟ شوف حزام جلد من خطوة.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 8.99,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب سطر بالمصري عن عسل نحل من Honey Hills. السعر ١٨٠ جنيه. اذكر السعر.",
+    "lang": "ar",
+    "expected": [
+      "Honey Hills",
+      "عسل نحل",
+      "١٨٠ جنيه"
+    ],
+    "actual": [],
+    "answer": "محتاج عسل نحل من Honey Hills؟ السعر ١٨٠ جنيه.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 1.41,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب إعلان بالمصري عن غسيل العربيات من برق وخلي الناس تبعت رسالة.",
+    "lang": "ar",
+    "expected": [
+      "برق",
+      "غسيل العربيات",
+      "ابعت|رسالة|بعتلنا"
+    ],
+    "actual": [],
+    "answer": "محتاج غسيل العربيات من برق؟ ابعتلنا رسالة.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.69,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "عايز بوست بالمصري عن تجهيز الهدايا من «ورق وورد» قبل العيد، من غير خصومات.",
+    "lang": "ar",
+    "expected": [
+      "ورق وورد",
+      "تجهيز الهدايا",
+      "قبل العيد"
+    ],
+    "actual": [],
+    "answer": "لسه بتجهّز؟ اسألنا عن تجهيز الهدايا من ورق وورد قبل العيد.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 3.64,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "Write one short English caption for Kivu mugs. No discounts.",
+    "lang": "en",
+    "expected": [
+      "Kivu",
+      "mug"
+    ],
+    "actual": [],
+    "answer": "Take a closer look at Kivu mugs.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 1.29,
+    "status": 200
+  }
+]

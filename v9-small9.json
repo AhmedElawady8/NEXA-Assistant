@@ -1,0 +1,224 @@
+{
+  "model": "small",
+  "sha256": "b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+  "idle_gpu_mib": 0,
+  "rows": [
+    {
+      "question": "اكتب كابشن بالمصري عن حقيبة ظهر من DayPack للناس اللي بتركب المترو كل يوم. من غير خصم.",
+      "answer": "الحقيبة ظهر من DayPack للناس اللي بتركب المترو كل يوم.",
+      "seconds": 7.17,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "عايز بوست بالمصري عن بن سادة من «حبة بن» للي بيبدأ شغله بدري. بلاش سعر.",
+      "answer": "بن سادة من حبة بن, شغله بدري, يبدأ اليوم.",
+      "seconds": 1.86,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اكتب إعلان بالمصري عن تنظيف الكوتشي من Fresh Step بعد الماتش. خليهم يبعتوا رسالة.",
+      "answer": "في عالم تنظيف الكوتشي، Fresh Step يُقدم معدات مبتكرة لمساعدتك في إزالة الشوائب والغبار. تنظف الكوتشي بسهولة، وتحافظ على جودة المعدات.",
+      "seconds": 1.24,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب كابشن بالمصري عن نوت بوك من سطر. اذكر السعر ٩٥ جنيه زي ما هو.",
+      "answer": "نوت بوك 95 جنيه",
+      "seconds": 0.33,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": true,
+        "numbers": false,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب بوست بالمصري عن بوكس هدايا من JoyBox للي نسي عيد ميلاد صاحبه. بلاش عروض.",
+      "answer": "joybox gift box for his birthday, forgot to buy. simple and elegant.",
+      "seconds": 0.45,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": false,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب كابشن بالمصري عن كورس رسم من «حتة فن» للمبتدئين. من غير مواعيد.",
+      "answer": "كورس رسم من «حتة فن» للمبتدئين بدون مواعيد.",
+      "seconds": 0.59,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اكتب إعلان بالمصري عن منظم مكتب من Neat للناس اللي بتشتغل من البيت. من غير هاشتاجات.",
+      "answer": "إعلان Neat للناس اللي بتشتغل من البيت: مكتب مُنظّم بسيط وسهل، يساعد في تنظيم الوقت وتنظيم المهام.",
+      "seconds": 0.88,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب سطر واحد بالمصري عن عصير بطيخ من صيف بعد التمرين. بلاش خصم.",
+      "answer": "العصير البطيخ من صيف بعد التمرين بلاش خصم.",
+      "seconds": 0.48,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": false,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "Write a short English caption for MossLine planters for a small balcony. No offers.",
+      "answer": "MossLine planters for small balconies – perfect for growing plants in limited space.",
+      "seconds": 1.5,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "Write an English headline for LoftWorks desk lamps. No promises or prices.",
+      "answer": "LoftWorks desk lamps illuminate the space with style and function.",
+      "seconds": 1.09,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اختصره لـ ١٢ كلمة من غير ما تحذف البراند أو المنتج.",
+      "answer": "ninety-five جنيه نوت بوك",
+      "seconds": 0.41,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": false,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "شيل السعر وخلي الناس تبعت رسالة.",
+      "answer": "95 جنيه نوت بوك تبعت رسالة",
+      "seconds": 0.39,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": true,
+        "numbers": false,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "Now in English. Keep the brand in Arabic and use notebook for the product. No price.",
+      "answer": "نوت بوك تبعت رسالة",
+      "seconds": 0.33,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": false,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "ارجع للمصري وخلي الاسم الجديد «يوميات» بدل القديم. من غير سعر.",
+      "answer": "يوميات تبعت رسالة",
+      "seconds": 0.31,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    }
+  ],
+  "device": "Vulkan1",
+  "load_s": 12.92,
+  "passed": 4,
+  "median_s": 0.5349999999999999,
+  "samples": 26,
+  "gpu_mib": 1443,
+  "engine_rss_mib": 1575
+}

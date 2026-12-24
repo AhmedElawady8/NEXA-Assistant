@@ -1,0 +1,182 @@
+[
+  {
+    "q": "اكتب إعلان بالمصري عن مخدة رقبة من Tiro للي بينام في الأتوبيس. من غير أسعار.",
+    "lang": "ar",
+    "answer": "بتنام في الأتوبيس؟ إيه رأيك في مخدة رقبة من Tiro؟",
+    "route": "editorial",
+    "seconds": 1.23,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن كارت معايدة من «كلمة حلوة» لعيد الأم. بلاش وعود.",
+    "lang": "ar",
+    "answer": "عيد الأم قرب؟ شوف كارت معايدة من كلمة حلوة.",
+    "route": "editorial",
+    "seconds": 1.1,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "عايز بوست بالمصري عن تنظيف السنيكرز من White Lace بعد المطر. اطلب من القارئ يبعت رسالة.",
+    "lang": "ar",
+    "answer": "ابعتلنا رسالة واسأل عن تنظيف السنيكرز من White Lace بعد المطر.",
+    "route": "editorial",
+    "seconds": 1.0,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "اكتب سطر واحد بالمصري عن محفظة كروت من لمّة. اذكر السعر ٢٧٠ جنيه زي ما هو.",
+    "lang": "ar",
+    "answer": "محفظة كروت من لمّة بـ٢٧٠ جنيه. إيه رأيك؟",
+    "route": "editorial",
+    "seconds": 0.89,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن تقفيل بلكونات من مساحة للناس اللي عندها تراب كتير. بلاش أسعار أو خصومات.",
+    "lang": "ar",
+    "answer": "تقفيل بلكونات في مساحة تُحتفظ بها للناس اللي عندها تراب كتير.",
+    "route": "model",
+    "seconds": 0.6,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن تورته من «حلو وبس» لعيد ميلاد زميلك في الشغل. خليهم يبعتوا رسالة.",
+    "lang": "ar",
+    "answer": "عيد ميلاد زميلك في الشغل قرب؟ شوف تورته من حلو وبس. ابعتلنا رسالة.",
+    "route": "editorial",
+    "seconds": 1.04,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "عايز بوست بالمصري عن سماعة من Loon للمذاكرة قبل الامتحان. من غير أي ادعاء عن الصوت.",
+    "lang": "ar",
+    "answer": "لسه بتجهّز؟ اسألنا عن سماعة من Loon قبل الامتحان.",
+    "route": "editorial",
+    "seconds": 1.03,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن تلوين فخار من «فرشة» في الدقي. بلاش مواعيد أو خصم.",
+    "lang": "ar",
+    "answer": "شوف تلوين فخار من فرشة في الدقي واسألنا عن التفاصيل.",
+    "route": "editorial",
+    "seconds": 0.97,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "Write an English caption for FieldFox backpacks for the train commute. No claims about features.",
+    "lang": "en",
+    "answer": "FieldFox backpacks for the train commute.",
+    "route": "model",
+    "seconds": 0.31,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  },
+  {
+    "q": "Write a short English headline for Zola coffee mugs. No discounts or prices.",
+    "lang": "en",
+    "answer": "Zola coffee mugs for everyday use.",
+    "route": "model",
+    "seconds": 0.6,
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "product": true,
+      "situation": true,
+      "numbers": true,
+      "no_offer": true,
+      "cta": true,
+      "language": true
+    },
+    "passed": true
+  }
+]

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEXA Assistant · Beta 7</title><link rel="stylesheet" href="/static/style.css">
+<body>
+<aside id="rail">
+<div class="brand"><img src="/static/logo.png" alt="nexa"><button id="hide" aria-label="Close">×</button></div>
+<button id="new" class="primary" data-t="new"></button>
+<button id="free" data-t="free"></button>
+<label for="search" data-t="history"></label><input id="search" type="search">
+<nav></nav><div class="railbase"><span class="dot"></span><span data-t="local"></span><br><small id="model"></small></div>
+</aside>
+<main>
+<header><button id="menu" aria-label="Menu">☰</button><div id="title"></div><div class="actions"><button id="export" data-t="print"></button><button id="toggle" data-t="source"></button><button id="theme">☾</button><button id="language">EN</button></div></header>
+<div id="scroll"><div id="feed" role="log"></div></div>
+<footer>
+<label id="noFallback"><input id="draftOnly" type="checkbox"><span></span></label>
+<div class="querybar"><button id="guide" type="button" data-t="guide"></button><div id="quick"></div></div>
+<form id="ask"><button id="attach" type="button" aria-label="Upload">＋</button><textarea id="q" rows="1" maxlength="650" dir="auto" required></textarea><button class="primary" id="send" aria-label="Send">↑</button></form>
+<div id="hint"></div></footer>
+</main>
+<aside id="panel"><div class="paneltop"><strong data-t="source"></strong><button id="close" aria-label="Close">×</button></div><div id="detail"></div></aside>
+<dialog id="dialog"><div class="paneltop"><strong data-t="preview"></strong><button id="dismiss" aria-label="Close">×</button></div><div id="review"></div><div id="error" role="alert"></div><button id="confirm" class="primary" data-t="confirm"></button></dialog>
+<dialog id="edit"><div class="paneltop"><strong data-t="editTitle"></strong><button id="cancelEdit">×</button></div><input id="rename" maxlength="120" dir="auto"><label><input id="pin" type="checkbox"><span data-t="pin"></span></label><button class="primary" id="saveTitle" data-t="save"></button></dialog>
+<input id="file" type="file" hidden accept=".csv,.xlsx,.pdf,.docx,.txt">
+<dialog id="builder"><div class="paneltop"><strong data-t="choose"></strong><button id="endGuide" aria-label="Close">×</button></div><form id="guided"><div id="choices"></div><p id="filterNote"></p><button class="primary" data-t="run"></button></form></dialog>
+<dialog id="campaignBox" aria-labelledby="briefTitle"><div class="paneltop"><strong id="briefTitle"></strong><button type="button" id="closeBrief" aria-label="Close">×</button></div><form id="campaignForm"></form></dialog>
+<div id="toast" role="alert" hidden></div>
+<script src="/static/app.js"></script></body></html>

@@ -1,0 +1,303 @@
+[
+  {
+    "file": "market8.csv",
+    "q": "مبيعاتنا كام؟",
+    "lang": "ar",
+    "expected": 166075,
+    "actual": 166075,
+    "answer": "إجمالي المبيعات · 1,660.75 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.03,
+    "status": 200
+  },
+  {
+    "file": "market8.csv",
+    "q": "And gross profit?",
+    "lang": "en",
+    "expected": 39050,
+    "actual": 39050,
+    "answer": "Gross profit · 390.50 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "market8.csv",
+    "q": "طب على انستا بس؟",
+    "lang": "ar",
+    "expected": 13025,
+    "actual": 13025,
+    "answer": "مجمل الربح · 130.25 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "market8.csv",
+    "q": "Total sales in February 2026",
+    "lang": "en",
+    "expected": 86025,
+    "actual": 86025,
+    "answer": "Total sales · 860.25 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "market8.csv",
+    "q": "طب واتساب بس؟",
+    "lang": "ar",
+    "expected": 21025,
+    "actual": 21025,
+    "answer": "إجمالي المبيعات · 210.25 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "market8.csv",
+    "q": "Net profit after taxes?",
+    "lang": "en",
+    "expected": null,
+    "actual": null,
+    "answer": "Net profit requires expenses and other items. Try gross profit if costs are available.",
+    "passed": true,
+    "route": "clarify",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "How much does Cedar cost?",
+    "lang": "en",
+    "expected": 1,
+    "actual": 1,
+    "answer": "The Cedar course costs 475 EGP.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.03,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "وامتى بتبدأ؟",
+    "lang": "ar",
+    "expected": 2,
+    "actual": null,
+    "answer": "لم أجد إجابة واحدة مؤكدة. راجع المقاطع أو حدّد سؤالك.",
+    "passed": false,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "What about support?",
+    "lang": "en",
+    "expected": 3,
+    "actual": null,
+    "answer": "Which subject do you mean? Include its name in the question.",
+    "passed": false,
+    "route": "clarify",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "سعر دورة سلمى كام؟",
+    "lang": "ar",
+    "expected": 4,
+    "actual": 4,
+    "answer": "سعر دورة سلمى ٣٨٠ جنيه.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.03,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "And when does it start?",
+    "lang": "en",
+    "expected": 5,
+    "actual": 5,
+    "answer": "تبدأ دورة سلمى يوم ٢٥ مايو.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.08,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "رقم تليفون سلمى كام؟",
+    "lang": "ar",
+    "expected": null,
+    "actual": null,
+    "answer": "لم أجد إجابة واحدة مؤكدة. راجع المقاطع أو حدّد سؤالك.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "classes8.txt",
+    "q": "Does Cedar include lunch?",
+    "lang": "en",
+    "expected": null,
+    "actual": null,
+    "answer": "No single confirmed answer. Review the passages or narrow your question.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.02,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن جراب موبايل من SnapCase للناس اللي موبايلها بيقع. بلاش عروض.",
+    "lang": "ar",
+    "expected": [
+      "SnapCase",
+      "جراب موبايل"
+    ],
+    "actual": [],
+    "answer": "بتقارن بين كذا اختيار؟ شوف جراب موبايل من SnapCase.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 11.9,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "عايز بوست بالمصري لبراند اسمه «بيت البن» بيبيع بن محوج. خليهم يبعتوا رسالة.",
+    "lang": "ar",
+    "expected": [
+      "بيت البن",
+      "بن محوج",
+      "رسالة|ابعت|بعتلنا"
+    ],
+    "actual": [],
+    "answer": "بيت البن بس بيعا بن محوج. ابعتلنا رسالة في بيت البن وقولنا إيه اللي في بالك.",
+    "passed": true,
+    "route": "model",
+    "seconds": 3.19,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب إعلان بالمصري عن تنضيف السجاد من CleanStep قبل العيد، من غير أسعار.",
+    "lang": "ar",
+    "expected": [
+      "CleanStep",
+      "تنضيف السجاد",
+      "العيد"
+    ],
+    "actual": [
+      "العيد"
+    ],
+    "answer": "بتقارن بين كذا اختيار؟ شوف تنضيف السجاد من CleanStep.",
+    "passed": false,
+    "route": "editorial",
+    "seconds": 5.28,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب سطر بالمصري عن علبة ألوان من ريشة. السعر ١٢٥ جنيه. اذكر السعر زي ما هو.",
+    "lang": "ar",
+    "expected": [
+      "ريشة",
+      "علبة ألوان",
+      "١٢٥ جنيه"
+    ],
+    "actual": [],
+    "answer": "بتقارن بين كذا اختيار؟ شوف علبة ألوان من ريشة بـ١٢٥ جنيه.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 3.14,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن كراسي مكتب من Work Nest للناس اللي بتشتغل من البيت.",
+    "lang": "ar",
+    "expected": [
+      "Work Nest",
+      "كراسي مكتب"
+    ],
+    "actual": [],
+    "answer": "**كابشن:**  \n\"كراسي مكتب من Work Nest – دلوقتي تجربة مكتب بسيط في المنزل\"\n\n**إعلان:**  \nأنت تشتغل من البيت، وتحتاج إلى كراسي مكتب تُريحك وتحفظك من الإرهاق؟  \nWork Nest كراسي مكتب تُساعدك في تجربة مكتب بسيط وراحة مُرضية في المنزل.  \nأنت تبحث عن كراسي مكتب تُشعرك بالراحة والكفاءة",
+    "passed": true,
+    "route": "model",
+    "seconds": 2.5,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب بوست بالمصري عن تأجير فساتين من «ليلة عمر» من غير هاشتاجات.",
+    "lang": "ar",
+    "expected": [
+      "ليلة عمر",
+      "تأجير فساتين"
+    ],
+    "actual": [],
+    "answer": "بتقارن بين كذا اختيار؟ شوف تأجير فساتين من ليلة عمر.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 4.93,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري لبراند اسمه Flow بيعمل زجاجات مياه للجيم. من غير خصومات.",
+    "lang": "ar",
+    "expected": [
+      "Flow",
+      "زجاجات مياه",
+      "جيم"
+    ],
+    "actual": [],
+    "answer": "بتقارن بين كذا اختيار؟ شوف زجاجات مياه للجيم من Flow.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 3.36,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب إعلان بالمصري عن دروس جيتار من وتر للمبتدئين. خليهم يسألوا في رسالة.",
+    "lang": "ar",
+    "expected": [
+      "وتر",
+      "دروس جيتار",
+      "رسالة|ابعت|بعتلنا"
+    ],
+    "actual": [],
+    "answer": "بتدوّر على دروس جيتار؟ ابعتلنا رسالة في وتر وقولنا إيه اللي في بالك.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 5.07,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "Write a short English caption for PineBox lunch boxes. No price or discount.",
+    "lang": "en",
+    "expected": [
+      "PineBox",
+      "lunch"
+    ],
+    "actual": [
+      "PineBox",
+      "lunch"
+    ],
+    "answer": "Fresh, healthy, and packed with flavor – every bite is a step toward better you.",
+    "passed": false,
+    "route": "model",
+    "seconds": 0.7,
+    "status": 200
+  }
+]

@@ -1,0 +1,8 @@
+[
+ [["سعر رحلة دهب كام؟",1,false],["When does it start?",2,true],["طب والإلغاء؟",3,true],["هل فيها وجبات؟",null,true]],
+ [["How much does the Cairo tour cost?",6,false],["طب الدعم؟",9,true],["When does it start?",7,true],["What are its cancellation conditions?",8,true],["What is its booking code?",null,true]],
+ [["سعر رحلة الأقصر كام؟",4,false],["طب ودهب؟",1,true],["What is its price in dollars?",null,true]],
+ [["When does the Cairo tour start?",7,false],["What about the Cairo tour price?",6,false],["What is its manager's name?",null,true],["When does it start?",null,false]],
+ [["How much is the Paris tour?",null,false],["What about its price?",null,false]],
+ [["تكلفة رحلة دهب",1,false],["تكلفة رحلة الأقصر",4,false],["سؤال جديد: تكلفة رحلة أسوان",null,false]]
+]

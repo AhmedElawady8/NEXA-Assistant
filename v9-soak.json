@@ -1,0 +1,80 @@
+{
+  "target_s": 120,
+  "gpu_idle": 0,
+  "errors": [],
+  "snapshots": [
+    {
+      "seconds": 19.73,
+      "cycles": 1,
+      "gpu_mib": 2835,
+      "errors": 0,
+      "db_bytes": 32768
+    },
+    {
+      "seconds": 31.77,
+      "cycles": 8,
+      "gpu_mib": 2835,
+      "errors": 0,
+      "db_bytes": 53248
+    },
+    {
+      "seconds": 61.37,
+      "cycles": 26,
+      "gpu_mib": 2835,
+      "errors": 0,
+      "db_bytes": 94208
+    },
+    {
+      "seconds": 91.04,
+      "cycles": 44,
+      "gpu_mib": 2835,
+      "errors": 0,
+      "db_bytes": 139264
+    }
+  ],
+  "ready_s": 26.65,
+  "duration_s": 120.0,
+  "cycles": 62,
+  "checks": {
+    "sales": {
+      "n": 62,
+      "p50_ms": 49.8,
+      "p95_ms": 69.5,
+      "max_ms": 178.9
+    },
+    "plan": {
+      "n": 62,
+      "p50_ms": 50.3,
+      "p95_ms": 68.8,
+      "max_ms": 182.4
+    },
+    "source": {
+      "n": 62,
+      "p50_ms": 59.7,
+      "p95_ms": 93.5,
+      "max_ms": 189.5
+    },
+    "lifecycle": {
+      "n": 62,
+      "p50_ms": 96.4,
+      "p95_ms": 122.6,
+      "max_ms": 235.6
+    },
+    "generation": {
+      "n": 4,
+      "p50_ms": 632.5,
+      "p95_ms": 19615.3,
+      "max_ms": 19615.3
+    }
+  },
+  "saved": [
+    62,
+    62,
+    62
+  ],
+  "rss_peak_mib": 2791.9,
+  "rss_by_minute_mib": [
+    1636.0,
+    1595.3
+  ]
+}

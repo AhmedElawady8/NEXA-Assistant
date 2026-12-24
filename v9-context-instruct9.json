@@ -1,0 +1,192 @@
+[
+  {
+    "q": "اكتب كابشن بالمصري عن حقيبة ظهر من DayPack للناس اللي بتركب المترو كل يوم. من غير خصم.",
+    "answer": "حقيبة ظهر من DayPack، مثالي للناس اللي بتركب المترو كل يوم!",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 4.49,
+    "copy_source": null,
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "عايز بوست بالمصري عن بن سادة من «حبة بن» للي بيبدأ شغله بدري. بلاش سعر.",
+    "answer": "بتبدأ شغلك بدري؟ إيه رأيك في بن سادة من حبة بن؟",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 5.33,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن تنظيف الكوتشي من Fresh Step بعد الماتش. خليهم يبعتوا رسالة.",
+    "answer": "ابعتلنا رسالة واسأل عن تنظيف الكوتشي من Fresh Step بعد الماتش.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.61,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن نوت بوك من سطر. اذكر السعر ٩٥ جنيه زي ما هو.",
+    "answer": "نوت بوك من سطر بـ٩٥ جنيه. إيه رأيك؟",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.02,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب بوست بالمصري عن بوكس هدايا من JoyBox للي نسي عيد ميلاد صاحبه. بلاش عروض.",
+    "answer": "نسيت عيد ميلاد صاحبك؟ بوكس هدايا من JoyBox بسّطه وابقى الهدية مميزة ومش بس تقدر تبقيه مفاجأة.",
+    "status": "draft",
+    "attempts": 1,
+    "elapsed": 1.96,
+    "copy_source": null,
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن كورس رسم من «حتة فن» للمبتدئين. من غير مواعيد.",
+    "answer": "شوف كورس رسم من حتة فن للمبتدئين واسألنا عن التفاصيل.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.64,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن منظم مكتب من Neat للناس اللي بتشتغل من البيت. من غير هاشتاجات.",
+    "answer": "منظم مكتب من Neat للناس اللي بتشتغل من البيت.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 3.48,
+    "copy_source": "edited",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب سطر واحد بالمصري عن عصير بطيخ من صيف بعد التمرين. بلاش خصم.",
+    "answer": "نفسك في حاجة ساقعة؟ جرّب عصير بطيخ من صيف بعد التمرين.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.92,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "Write a short English caption for MossLine planters for a small balcony. No offers.",
+    "answer": "Take a closer look at MossLine planters for a small balcony.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.71,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "Write an English headline for LoftWorks desk lamps. No promises or prices.",
+    "answer": "LoftWorks desk lamps – Illuminate your space with style and functionality.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 1.79,
+    "copy_source": null,
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اختصره لـ ١٢ كلمة من غير ما تحذف البراند أو المنتج.",
+    "answer": "المسودة ماعدّتش المراجعة. وضّح التعديل أو اكتب المنتج والاسم المطلوبين.",
+    "status": "clarify",
+    "attempts": 2,
+    "elapsed": 2.26,
+    "copy_source": null,
+    "passed": false,
+    "context": true
+  },
+  {
+    "q": "شيل السعر وخلي الناس تبعت رسالة.",
+    "answer": "نوت بوك من سطر. ابعتلنا رسالة.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.33,
+    "copy_source": "edited",
+    "passed": true,
+    "context": true
+  },
+  {
+    "q": "Now in English. Keep the brand in Arabic and use notebook for the product. No price.",
+    "answer": "Message us about the سطر notebook.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 2.24,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": true
+  },
+  {
+    "q": "ارجع للمصري وخلي الاسم الجديد «يوميات» بدل القديم. من غير سعر.",
+    "answer": "كل يوم يبدأ بصفحة جديدة في يوميات نوت بوك. ابعتلنا رسالة.",
+    "status": "draft",
+    "attempts": 1,
+    "elapsed": 1.12,
+    "copy_source": "edited",
+    "passed": true,
+    "context": true
+  },
+  {
+    "q": "اختصره وخليه مناسب لإنستجرام",
+    "answer": "يوميات نوت بوك، كل يوم يبدأ برسالة. ابعتها بس.",
+    "status": "draft",
+    "attempts": 1,
+    "elapsed": 1.09,
+    "copy_source": null,
+    "passed": true,
+    "context": true
+  },
+  {
+    "q": "موضوع جديد. اكتب كابشن بالمصري عن شال من «ليلة شتا» للناس اللي بتخرج بدري.",
+    "answer": "الشتوة بس تمر، بس شال ليلة شتا للناس اللي بتخرج بدري بيحصل على الدرجة، خلّي بس الرياح تمشي وتكفي.",
+    "status": "draft",
+    "attempts": 1,
+    "elapsed": 1.27,
+    "copy_source": "edited",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن صندوق كتب من PageDrop. السعر ١٦٠ جنيه. اذكر السعر.",
+    "answer": "صندوق كتب من PageDrop بـ١٦٠ جنيه. إيه رأيك؟",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 1.89,
+    "copy_source": "editorial",
+    "passed": true,
+    "context": false
+  },
+  {
+    "q": "خلي السعر ٢١٠ جنيه بدل السعر القديم",
+    "answer": "صندوق كتب من PageDrop بـ٢١٠ جنيه. إيه رأيك؟",
+    "status": "draft",
+    "attempts": 0,
+    "elapsed": 0.01,
+    "copy_source": "edited",
+    "passed": true,
+    "context": true
+  },
+  {
+    "q": "خليه أقصر وخليهم يبعتوا رسالة.",
+    "answer": "شال من ليلة شتا. ابعتلنا رسالة.",
+    "status": "draft",
+    "attempts": 2,
+    "elapsed": 3.71,
+    "copy_source": "edited",
+    "passed": true,
+    "context": true
+  }
+]

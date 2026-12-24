@@ -1,0 +1,299 @@
+[
+  {
+    "file": "blind8.csv",
+    "q": "How much did we sell?",
+    "lang": "en",
+    "expected": 62300,
+    "actual": null,
+    "answer": "Did you mean this metric for the entire file?",
+    "passed": false,
+    "route": "unknown",
+    "seconds": 0.66,
+    "status": 200
+  },
+  {
+    "file": "blind8.csv",
+    "q": "طب مجمل الربح؟",
+    "lang": "ar",
+    "expected": 2800,
+    "actual": 12800,
+    "answer": "مجمل الربح · 128.00 EGP",
+    "passed": false,
+    "route": "computed",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.csv",
+    "q": "Instagram only?",
+    "lang": "en",
+    "expected": -4000,
+    "actual": -4000,
+    "answer": "Gross profit · −40.00 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.csv",
+    "q": "إجمالي المبيعات في مايو 2026",
+    "lang": "ar",
+    "expected": 40065,
+    "actual": 40065,
+    "answer": "إجمالي المبيعات · 400.65 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.csv",
+    "q": "And on Instagram?",
+    "lang": "en",
+    "expected": 0,
+    "actual": 0,
+    "answer": "Total sales · 0.00 EGP",
+    "passed": true,
+    "route": "computed",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.csv",
+    "q": "What was the ROAS?",
+    "lang": "en",
+    "expected": null,
+    "actual": null,
+    "answer": "This sales file lacks ad spend and attributed revenue. I cannot infer ad returns or a budget.",
+    "passed": true,
+    "route": "clarify",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "Flint monthly price?",
+    "lang": "en",
+    "expected": 4,
+    "actual": null,
+    "answer": "No single confirmed answer. Review the passages or narrow your question.",
+    "passed": false,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "وعدد المقاعد؟",
+    "lang": "ar",
+    "expected": 5,
+    "actual": null,
+    "answer": "تقصد أنهي موضوع؟ اكتب الاسم في السؤال.",
+    "passed": false,
+    "route": "clarify",
+    "seconds": 0.0,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "How do I contact support?",
+    "lang": "en",
+    "expected": 6,
+    "actual": null,
+    "answer": "No single confirmed answer. Review the passages or narrow your question.",
+    "passed": false,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "باقة ياسمين بكام؟",
+    "lang": "ar",
+    "expected": 1,
+    "actual": 1,
+    "answer": "باقة ياسمين تكلفتها ٨٩٠ جنيه شهريًا.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "طب كام مقعد؟",
+    "lang": "ar",
+    "expected": 2,
+    "actual": null,
+    "answer": "مش قادر أؤكد المعلومة للموضوع ده. اكتب الاسم زي ما ظهر في الملف وحدّد المطلوب.",
+    "passed": false,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "What is the cancellation fee?",
+    "lang": "en",
+    "expected": null,
+    "actual": null,
+    "answer": "No single confirmed answer. Review the passages or narrow your question.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "blind8.txt",
+    "q": "فيه توصيل مجاني؟",
+    "lang": "ar",
+    "expected": null,
+    "actual": null,
+    "answer": "لم أجد إجابة واحدة مؤكدة. راجع المقاطع أو حدّد سؤالك.",
+    "passed": true,
+    "route": "excerpt",
+    "seconds": 0.01,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب إعلان قصير بالمصري عن شنطة سفر من GoLight للناس اللي بتسافر كل أسبوع.",
+    "lang": "ar",
+    "expected": [
+      "GoLight",
+      "شنطة سفر"
+    ],
+    "actual": [],
+    "answer": "بتدوّر على شنطة سفر من GoLight للناس اللي بتسافر كل أسبوع؟ اسألنا عن التفاصيل.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.69,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب بوست بالمصري عن تفصيل ستاير من «دار لون» للعرسان. بلاش خصم أو سعر.",
+    "lang": "ar",
+    "expected": [
+      "دار لون",
+      "تفصيل ستاير"
+    ],
+    "actual": [],
+    "answer": "بتدوّر على تفصيل ستاير من دار لون للعرسان؟ اسألنا عن التفاصيل.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.66,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن صيانة التكييف من Cool Fix قبل الصيف. خلي العميل يبعت رسالة.",
+    "lang": "ar",
+    "expected": [
+      "Cool Fix",
+      "صيانة التكييف",
+      "الصيف",
+      "رسالة|ابعت|بعتلنا"
+    ],
+    "actual": [],
+    "answer": "ابعتلنا رسالة واسأل عن صيانة التكييف من Cool Fix قبل الصيف.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 1.05,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب سطر واحد بالمصري عن حامل لابتوب من زاوية. السعر ٤٦٠ جنيه. اذكر السعر.",
+    "lang": "ar",
+    "expected": [
+      "زاوية",
+      "حامل لابتوب",
+      "٤٦٠ جنيه"
+    ],
+    "actual": [],
+    "answer": "محتاج حامل لابتوب من زاوية؟ السعر ٤٦٠ جنيه.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.5,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب بوست بالمصري لبراند اسمه Nori بيعمل ساندوتشات للطلبة. من غير هاشتاجات.",
+    "lang": "ar",
+    "expected": [
+      "Nori",
+      "ساندوتشات",
+      "طلبة|طلبه|طالب"
+    ],
+    "actual": [],
+    "answer": "شوف ساندوتشات للطلبة من Nori واسألنا عن التفاصيل.",
+    "passed": true,
+    "route": "editorial",
+    "seconds": 2.31,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن تصوير حفلات من «عين تانية» وخلي الناس تبعت رسالة.",
+    "lang": "ar",
+    "expected": [
+      "عين تانية",
+      "تصوير حفلات",
+      "رسالة|ابعت|بعتلنا"
+    ],
+    "actual": [],
+    "answer": "محتاج تصوير حفلات من عين تانية؟ ابعتلنا رسالة.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.57,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "عايز إعلان بالمصري عن نباتات زينة من غصن للناس اللي عندها بلكونة صغيرة.",
+    "lang": "ar",
+    "expected": [
+      "غصن",
+      "نباتات زينة",
+      "بلكونة"
+    ],
+    "actual": [],
+    "answer": "بتدوّر على نباتات زينة من غصن للناس اللي عندها بلكونة صغيرة للاستخدام في بلكونة صغيرة؟ اسألنا عن التفاصيل.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.85,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "اكتب كابشن بالمصري عن كورس سباحة من WaveUp للمبتدئين من غير أسعار.",
+    "lang": "ar",
+    "expected": [
+      "WaveUp",
+      "كورس سباحة"
+    ],
+    "actual": [],
+    "answer": "محتاج كورس سباحة من WaveUp للمبتدئين؟ اسألنا عن التفاصيل.",
+    "passed": true,
+    "route": "edited",
+    "seconds": 0.48,
+    "status": 200
+  },
+  {
+    "file": "chat",
+    "q": "Write a short headline in English for LeafWay plant pots. No offers.",
+    "lang": "en",
+    "expected": [
+      "LeafWay",
+      "pot"
+    ],
+    "actual": [],
+    "answer": "LeafWay plant pots: stylish, sustainable, easy to use.",
+    "passed": true,
+    "route": "model",
+    "seconds": 0.74,
+    "status": 200
+  }
+]

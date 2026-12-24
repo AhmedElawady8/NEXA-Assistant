@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openpyxl
+python-multipart
+pypdf
+python-docx
+defusedxml
+httpx
+onnxruntime
+tokenizers
+numpy

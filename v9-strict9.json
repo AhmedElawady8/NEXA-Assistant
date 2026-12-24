@@ -1,0 +1,72 @@
+[
+  {
+    "q": "اكتب إعلان بالمصري عن مخدة رقبة من Tiro للي بينام في الأتوبيس. من غير أسعار.",
+    "answer": "المسودتان ماعدّوش المراجعة. جرّب توضيح المنتج والموقف المطلوب، أو اسمح بالصياغة الاحتياطية.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 20.34
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن كارت معايدة من «كلمة حلوة» لعيد الأم. بلاش وعود.",
+    "answer": "كارت معايدة من كلمة حلوة عشان الأم اللي بتقدرني.",
+    "status": "draft",
+    "copy_source": null,
+    "elapsed": 2.43
+  },
+  {
+    "q": "عايز بوست بالمصري عن تنظيف السنيكرز من White Lace بعد المطر. اطلب من القارئ يبعت رسالة.",
+    "answer": "المسودتان ماعدّوش المراجعة. جرّب توضيح المنتج والموقف المطلوب، أو اسمح بالصياغة الاحتياطية.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 5.52
+  },
+  {
+    "q": "اكتب سطر واحد بالمصري عن محفظة كروت من لمّة. اذكر السعر ٢٧٠ جنيه زي ما هو.",
+    "answer": "المسودتان ماعدّوش المراجعة. جرّب توضيح المنتج والموقف المطلوب، أو اسمح بالصياغة الاحتياطية.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 3.11
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن تقفيل بلكونات من مساحة للناس اللي عندها تراب كتير. بلاش أسعار أو خصومات.",
+    "answer": "تقفيل بلكونات من مساحة للناس اللي عندها تراب كتير.",
+    "status": "draft",
+    "copy_source": "edited",
+    "elapsed": 3.03
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن تورته من «حلو وبس» لعيد ميلاد زميلك في الشغل. خليهم يبعتوا رسالة.",
+    "answer": "المسودتان ماعدّوش المراجعة. جرّب توضيح المنتج والموقف المطلوب، أو اسمح بالصياغة الاحتياطية.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 3.22
+  },
+  {
+    "q": "عايز بوست بالمصري عن سماعة من Loon للمذاكرة قبل الامتحان. من غير أي ادعاء عن الصوت.",
+    "answer": "سماعة من Loon عشان تركز في المذاكرة قبل الامتحان.",
+    "status": "draft",
+    "copy_source": null,
+    "elapsed": 2.2
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن تلوين فخار من «فرشة» في الدقي. بلاش مواعيد أو خصم.",
+    "answer": "المسودتان ماعدّوش المراجعة. جرّب توضيح المنتج والموقف المطلوب، أو اسمح بالصياغة الاحتياطية.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 2.93
+  },
+  {
+    "q": "Write an English caption for FieldFox backpacks for the train commute. No claims about features.",
+    "answer": "Neither draft passed review. Describe a specific product and situation or enable fallback copy.",
+    "status": "clarify",
+    "copy_source": null,
+    "elapsed": 2.44
+  },
+  {
+    "q": "Write a short English headline for Zola coffee mugs. No discounts or prices.",
+    "answer": "Elevate Your Morning with Zola Coffee Mugs",
+    "status": "draft",
+    "copy_source": null,
+    "elapsed": 1.64
+  }
+]

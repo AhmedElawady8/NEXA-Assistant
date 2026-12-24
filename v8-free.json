@@ -1,0 +1,114 @@
+[
+  {
+    "q": "اكتب سطر بالمصري لبراند اسمه Luma بيبيع شمع معطر للبيت. جملة واحدة من غير وعود أو عروض.",
+    "answer": "بتدوّر على شمع معطر من Luma للبيت؟",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.45,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "اكتب كابشن مصري لبراند اسمه Rawa بيعمل مجات فخار. خلي اللي بيقرأ يبعت رسالة. من غير خصومات.",
+    "answer": "بتدوّر على مجات فخار من Rawa؟ ابعتلنا رسالة.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.48,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "عايز بوست صغير بالعامية المصرية لمكتبة اسمها ورق عن تبادل الكتب. بلاش أسعار.",
+    "answer": "بتدوّر على تبادل كتب؟ تبادل الكتب من ورق.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.56,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن خدمة تصليح العجل من WheelLab للناس اللي بتروح الشغل بالعجلة. من غير أسعار ولا عروض.",
+    "answer": "محتاج خدمة تصليح العجل؟ ابعتلنا في WheelLab وقولنا إيه المشكلة.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 3.04,
+    "attempts": 2,
+    "route": "editorial"
+  },
+  {
+    "q": "اكتب سطر واحد بالمصري عن عصير مانجا من مانجو ستوب. بلاش هاشتاجات.",
+    "answer": "بتدوّر على عصير مانجا من مانجو ستوب؟",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.9,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن أجندة من براند اسمه Forsa لتنظيم يوم الشغل، من غير سعر أو خصم.",
+    "answer": "بتدوّر على أجندة من Forsa لتنظيم يوم الشغل؟ اسألنا عن التفاصيل.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.23,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "اكتب إعلان بسيط بالمصري لورشة رسم اسمها لون في المعادي. مفيش سعر أو مواعيد مؤكدة.",
+    "answer": "بتدوّر على ورشة رسم من لون في المعادي؟ اسألنا عن التفاصيل.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.78,
+    "attempts": 1,
+    "route": "edited"
+  },
+  {
+    "q": "عايز إعلان قصير بالمصري عن محفظة جلد من NileCraft. السعر ٣٢٠ جنيه. اذكر السعر زي ما هو من غير عروض.",
+    "answer": "بتدوّر على محفظة جلد من NileCraft؟ سعرها ٣٢٠ جنيه.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.23,
+    "attempts": 1,
+    "route": "edited"
+  }
+]

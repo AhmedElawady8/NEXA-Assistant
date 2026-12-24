@@ -1,0 +1,112 @@
+[
+  {
+    "file": "plans.txt",
+    "q": "ممكن اعرف باقة Nour بكام؟",
+    "expected": 4,
+    "actual": 4,
+    "ok": true,
+    "answer": "تكلفة باقة نور ١٦٠ جنيه شهريًا.",
+    "attempts": null,
+    "seconds": 0.02
+  },
+  {
+    "file": "plans.txt",
+    "q": "And support?",
+    "expected": 6,
+    "actual": 6,
+    "ok": true,
+    "answer": "الدعم لباقة نور عبر الهاتف فقط.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "plans.txt",
+    "q": "أطلس بكام؟",
+    "expected": 1,
+    "actual": 1,
+    "ok": true,
+    "answer": "The Atlas plan costs 240 EGP per month.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "plans.txt",
+    "q": "طب والدعم؟",
+    "expected": 3,
+    "actual": 3,
+    "ok": true,
+    "answer": "Atlas support is available by email only.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "trips.txt",
+    "q": "رحلة Dahab بكام؟",
+    "expected": 1,
+    "actual": 1,
+    "ok": true,
+    "answer": "رحلة دهب تكلفتها ٩٥٠ جنيه للفرد.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "trips.txt",
+    "q": "رحلة دهب هتبدأ امتى؟",
+    "expected": 2,
+    "actual": 2,
+    "ok": true,
+    "answer": "تبدأ رحلة دهب الساعة السادسة صباحًا.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "trips.txt",
+    "q": "سعر رحلة Luxor",
+    "expected": 4,
+    "actual": 4,
+    "ok": true,
+    "answer": "رحلة الأقصر تكلفتها ١٨٠٠ جنيه للفرد.",
+    "attempts": null,
+    "seconds": 0.02
+  },
+  {
+    "file": "catalog.txt",
+    "q": "سعر بيكسل",
+    "expected": 3,
+    "actual": 3,
+    "ok": true,
+    "answer": "Pixel costs 780 EGP.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": "catalog.txt",
+    "q": "camera Sama price",
+    "expected": 6,
+    "actual": 6,
+    "ok": true,
+    "answer": "تكلفة كاميرا سما ٩٠٠ جنيه.",
+    "attempts": null,
+    "seconds": 0.01
+  },
+  {
+    "file": null,
+    "q": "اكتب سطر واحد بس بالمصري لإعلان عن قهوة لطلبة الجامعة بدون أي خصومات أو أسعار",
+    "expected": null,
+    "actual": null,
+    "ok": true,
+    "answer": "لطلبة الجامعة، قهوة مقرّبة وطيبة، تذوقها قبل أن تبدأ درسك.",
+    "attempts": 1,
+    "seconds": 6.95
+  },
+  {
+    "file": null,
+    "q": "Write a single short Instagram caption for a tea shop. No discounts or prices.",
+    "expected": null,
+    "actual": null,
+    "ok": true,
+    "answer": "☕️ Sip the moment. 🌿 Fresh, bold, and perfect. 🌞",
+    "attempts": 1,
+    "seconds": 1.13
+  }
+]

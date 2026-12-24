@@ -1,0 +1,97 @@
+{
+  "gpu_baseline_mib": 135,
+  "cases": [
+    {
+      "label": "sales_10000",
+      "n": 12,
+      "parallel": 1,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 63.0,
+      "p95_ms": 94.0,
+      "max_ms": 94.0,
+      "per_second": 14.76
+    },
+    {
+      "label": "profit_10000",
+      "n": 24,
+      "parallel": 4,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 219.0,
+      "p95_ms": 328.0,
+      "max_ms": 468.0,
+      "per_second": 16.52
+    },
+    {
+      "label": "search",
+      "n": 24,
+      "parallel": 4,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 78.0,
+      "p95_ms": 141.0,
+      "max_ms": 156.0,
+      "per_second": 48.0
+    },
+    {
+      "label": "brief",
+      "n": 80,
+      "parallel": 8,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 47.0,
+      "p95_ms": 360.0,
+      "max_ms": 1344.0,
+      "per_second": 55.67
+    },
+    {
+      "label": "history",
+      "n": 32,
+      "parallel": 4,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 16.0,
+      "p95_ms": 46.0,
+      "max_ms": 47.0,
+      "per_second": 170.21
+    },
+    {
+      "label": "model",
+      "n": 4,
+      "parallel": 2,
+      "errors": 0,
+      "example": [],
+      "p50_ms": 4140.5,
+      "p95_ms": 7640.0,
+      "max_ms": 7640.0,
+      "per_second": 0.45
+    }
+  ],
+  "api_start_s": 4.69,
+  "model_ready_s": 16.92,
+  "model": "Vulkan1",
+  "imports_ms": {
+    "10000.csv": [
+      329.0,
+      78.0,
+      109.0,
+      203.0
+    ],
+    "studio.txt": [
+      2266.0,
+      31.0,
+      32.0,
+      31.0
+    ]
+  },
+  "elapsed_s": 33.48,
+  "ram_mib": {
+    "api_peak": 462.8,
+    "model_peak": 991.9,
+    "combined_peak": 1230.4
+  },
+  "ram_samples": 139,
+  "gpu_peak_mib": 1465,
+  "gpu_samples": 29
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "q": "اكتب سطر بالمصري لبراند اسمه Luma بيبيع شمع معطر للبيت. جملة واحدة من غير وعود أو عروض.",
+    "answer": "لما تختار شمعا معطرًا للبيت، اختر Luma.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 5.75,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "اكتب كابشن مصري لبراند اسمه Rawa بيعمل مجات فخار. خلي اللي بيقرأ يبعت رسالة. من غير خصومات.",
+    "answer": "RAWA – تُصنع بجودة تُلهم، تُصنع بروح تُلهم.",
+    "checks": {
+      "draft": true,
+      "brand": false,
+      "topic": false,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.47,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "عايز بوست صغير بالعامية المصرية لمكتبة اسمها ورق عن تبادل الكتب. بلاش أسعار.",
+    "answer": "المسودة ماعدّتش فحص الجودة. حدّد المنتج والجمهور أو استخدم خطة الحملة.",
+    "checks": {
+      "draft": false,
+      "brand": false,
+      "topic": false,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 1.52,
+    "attempts": 2,
+    "route": "model"
+  },
+  {
+    "q": "اكتب إعلان بالمصري عن خدمة تصليح العجل من WheelLab للناس اللي بتروح الشغل بالعجلة. من غير أسعار ولا عروض.",
+    "answer": "كل يوم تروح الشغل بالعجلة وتتعرض لمشكلة؟ شوف خدمة WheelLab ونحلها بسرعة.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.6,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "اكتب سطر واحد بالمصري عن عصير مانجا من مانجو ستوب. بلاش هاشتاجات.",
+    "answer": "أصفر مانجو ستوب، ناضج ورائع.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.36,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "اكتب كابشن بالمصري عن أجندة من براند اسمه Forsa لتنظيم يوم الشغل، من غير سعر أو خصم.",
+    "answer": "أجندة من براند Forsa – ترتيب يومك بسلاسة.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.43,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "اكتب إعلان بسيط بالمصري لورشة رسم اسمها لون في المعادي. مفيش سعر أو مواعيد مؤكدة.",
+    "answer": "في المعادي، تعلّم لونًا جديدًا مع لون في رشة رسم. لا توجد سعر، فقط تعلّم ونُقدّم لك ما يناسبك.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.78,
+    "attempts": 1,
+    "route": "model"
+  },
+  {
+    "q": "عايز إعلان قصير بالمصري عن محفظة جلد من NileCraft. السعر ٣٢٠ جنيه. اذكر السعر زي ما هو من غير عروض.",
+    "answer": "كل يوم ترتدي محفظة جلد من NileCraft وتناسبك. ٣٢٠ جنيه.",
+    "checks": {
+      "draft": true,
+      "brand": true,
+      "topic": true,
+      "numbers": true,
+      "no_offer": true
+    },
+    "seconds": 0.5,
+    "attempts": 1,
+    "route": "model"
+  }
+]

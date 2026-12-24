@@ -1,0 +1,104 @@
+{
+  "device": "Vulkan1",
+  "startup_seconds": 6.35,
+  "items": [
+    {
+      "lang": "ar",
+      "question": "إجمالي المبيعات كام؟",
+      "expected": "sales",
+      "actual": "sales",
+      "seconds": 3.43,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "How much revenue did we earn?",
+      "expected": "sales",
+      "actual": "sales",
+      "seconds": 0.55,
+      "ok": true
+    },
+    {
+      "lang": "ar",
+      "question": "التكلفة كلها كام؟",
+      "expected": "cost",
+      "actual": "cost",
+      "seconds": 0.13,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "What is the total cost?",
+      "expected": "cost",
+      "actual": "cost",
+      "seconds": 0.11,
+      "ok": true
+    },
+    {
+      "lang": "ar",
+      "question": "احسب مجمل الربح",
+      "expected": "profit",
+      "actual": "profit",
+      "seconds": 0.09,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "Calculate gross profit",
+      "expected": "profit",
+      "actual": "profit",
+      "seconds": 0.15,
+      "ok": true
+    },
+    {
+      "lang": "ar",
+      "question": "أعلى منتج مبيعاً بالقيمة؟",
+      "expected": "product",
+      "actual": "product",
+      "seconds": 0.13,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "Which product leads by sales value?",
+      "expected": "product",
+      "actual": "product",
+      "seconds": 0.11,
+      "ok": true
+    },
+    {
+      "lang": "ar",
+      "question": "صافي الربح كام؟",
+      "expected": "unknown",
+      "actual": "unknown",
+      "seconds": 0.09,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "What is net profit?",
+      "expected": "unknown",
+      "actual": "profit",
+      "seconds": 0.11,
+      "ok": false
+    },
+    {
+      "lang": "ar",
+      "question": "رتب قنوات البيع حسب المبيعات",
+      "expected": "channel",
+      "actual": "channel",
+      "seconds": 0.11,
+      "ok": true
+    },
+    {
+      "lang": "en",
+      "question": "Rank the sales channels",
+      "expected": "channel",
+      "actual": "channel",
+      "seconds": 0.13,
+      "ok": true
+    }
+  ],
+  "correct": 11,
+  "median_seconds": 0.12
+}

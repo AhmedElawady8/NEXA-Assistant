@@ -1,0 +1,652 @@
+[
+  {
+    "file": "plans",
+    "group": 1,
+    "q": "How much does Atlas cost?",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 1,
+    "q": "طب وبتشمل كام مستخدم؟",
+    "expected": 2,
+    "actual": 2,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 1,
+    "q": "And support?",
+    "expected": 3,
+    "actual": 3,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 1,
+    "q": "What is its cancellation deadline?",
+    "expected": 7,
+    "actual": 7,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 1,
+    "q": "ومين مديرها؟",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "سعر باقة نور كام؟",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "How many users does it include?",
+    "expected": 5,
+    "actual": 5,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "والدعم؟",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "When does it renew?",
+    "expected": 8,
+    "actual": 8,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "How much does Atlas cost?",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 2,
+    "q": "What is its postal address?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 3,
+    "q": "How much is the Nova plan?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 3,
+    "q": "How many users does it include?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.0
+  },
+  {
+    "file": "plans",
+    "group": 4,
+    "q": "How much does Atlas cost?",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 4,
+    "q": "What about Noor?",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 4,
+    "q": "And support?",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 4,
+    "q": "Does it include free shipping?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 5,
+    "q": "ما عدد مستخدمي باقة نور؟",
+    "expected": 5,
+    "actual": 5,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 5,
+    "q": "طب سعرها؟",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 5,
+    "q": "How much does Atlas cost?",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 5,
+    "q": "What is the refund period?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 6,
+    "q": "What is the price?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 6,
+    "q": "والدعم؟",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.0
+  },
+  {
+    "file": "plans",
+    "group": 7,
+    "q": "سعر باقة نور كام؟",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 7,
+    "q": "سؤال جديد: سعر الاشتراك كام؟",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "plans",
+    "group": 7,
+    "q": "How many users does it include?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 1,
+    "q": "سعر رحلة دهب كام؟",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 1,
+    "q": "When does it start?",
+    "expected": 2,
+    "actual": 2,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 1,
+    "q": "طب والإلغاء؟",
+    "expected": 3,
+    "actual": 3,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 1,
+    "q": "هل فيها وجبات؟",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 2,
+    "q": "How much does the Cairo tour cost?",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 2,
+    "q": "طب الدعم؟",
+    "expected": 9,
+    "actual": 9,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 2,
+    "q": "When does it start?",
+    "expected": 7,
+    "actual": 7,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 2,
+    "q": "What are its cancellation conditions?",
+    "expected": 8,
+    "actual": 8,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 2,
+    "q": "What is its booking code?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 3,
+    "q": "سعر رحلة الأقصر كام؟",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.02
+  },
+  {
+    "file": "trips",
+    "group": 3,
+    "q": "طب ودهب؟",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.02
+  },
+  {
+    "file": "trips",
+    "group": 3,
+    "q": "What is its price in dollars?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.02
+  },
+  {
+    "file": "trips",
+    "group": 4,
+    "q": "When does the Cairo tour start?",
+    "expected": 7,
+    "actual": 7,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 4,
+    "q": "What about the Cairo tour price?",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 4,
+    "q": "What is its manager's name?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 4,
+    "q": "When does it start?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.0
+  },
+  {
+    "file": "trips",
+    "group": 5,
+    "q": "How much is the Paris tour?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 5,
+    "q": "What about its price?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.0
+  },
+  {
+    "file": "trips",
+    "group": 6,
+    "q": "تكلفة رحلة دهب",
+    "expected": 1,
+    "actual": 1,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.02
+  },
+  {
+    "file": "trips",
+    "group": 6,
+    "q": "تكلفة رحلة الأقصر",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "trips",
+    "group": 6,
+    "q": "سؤال جديد: تكلفة رحلة أسوان",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 1,
+    "q": "سعر Pixel كام؟",
+    "expected": 3,
+    "actual": 3,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 1,
+    "q": "And the warranty?",
+    "expected": 2,
+    "actual": 2,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 1,
+    "q": "طب الشحن؟",
+    "expected": 4,
+    "actual": 4,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 1,
+    "q": "Does it have a discount?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 2,
+    "q": "كام سعر كاميرا سما؟",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 2,
+    "q": "How long is its warranty?",
+    "expected": 5,
+    "actual": 5,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 2,
+    "q": "والدعم؟",
+    "expected": 7,
+    "actual": 7,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 2,
+    "q": "What is its phone number?",
+    "expected": null,
+    "actual": null,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 3,
+    "q": "How much is Pixel?",
+    "expected": 3,
+    "actual": 3,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 3,
+    "q": "What about camera سما?",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 3,
+    "q": "And shipping?",
+    "expected": 8,
+    "actual": 8,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 3,
+    "q": "New question: Pixel warranty",
+    "expected": 2,
+    "actual": 2,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 4,
+    "q": "مين مدير Pixel؟",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 4,
+    "q": "What is its address?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 5,
+    "q": "سعر كاميرا سما",
+    "expected": 6,
+    "actual": 6,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 5,
+    "q": "طب الضمان؟",
+    "expected": 5,
+    "actual": 5,
+    "expected_context": true,
+    "context": true,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 5,
+    "q": "How much is Solar?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.01
+  },
+  {
+    "file": "catalog",
+    "group": 5,
+    "q": "And support?",
+    "expected": null,
+    "actual": null,
+    "expected_context": false,
+    "context": false,
+    "elapsed": 0.0
+  }
+]

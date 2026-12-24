@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "q": "اقترح شعارًا عربيًا قصيرًا لمقهى. أجب بسطر واحد فقط.",
+    "status": "draft",
+    "answer": "مقهى بسيط ومرح.",
+    "elapsed": 0.98
+  },
+  {
+    "id": 1,
+    "q": "Write a single short slogan for a coffee shop. Only one line.",
+    "status": "draft",
+    "answer": "Sip, savor, and thrive.",
+    "elapsed": 0.34
+  }
+]

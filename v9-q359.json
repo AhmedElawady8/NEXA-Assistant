@@ -1,0 +1,224 @@
+{
+  "model": "q35",
+  "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+  "idle_gpu_mib": 208,
+  "rows": [
+    {
+      "question": "اكتب كابشن بالمصري عن حقيبة ظهر من DayPack للناس اللي بتركب المترو كل يوم. من غير خصم.",
+      "answer": "من أول يوم في المترو، هتقدر تحمي حقائبك من DayPack بسلام، ولازمها في يومك.",
+      "seconds": 20.34,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "عايز بوست بالمصري عن بن سادة من «حبة بن» للي بيبدأ شغله بدري. بلاش سعر.",
+      "answer": "لو كنت بتدور على حبة بن من الصباح، بن سادة من حبة بن يخليك تبدأ شغلك بدري.",
+      "seconds": 1.48,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اكتب إعلان بالمصري عن تنظيف الكوتشي من Fresh Step بعد الماتش. خليهم يبعتوا رسالة.",
+      "answer": "عايزين الكوتش يطلع من الماتش نظيف ومريح؟ جرب Fresh Step وبعيهم رسالة.",
+      "seconds": 1.19,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب كابشن بالمصري عن نوت بوك من سطر. اذكر السعر ٩٥ جنيه زي ما هو.",
+      "answer": "بعد ما نوت بوكك بيبقى في البيت، عشان ما يضيع وقتك، سعره ٩٥ جنيه.",
+      "seconds": 1.26,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب بوست بالمصري عن بوكس هدايا من JoyBox للي نسي عيد ميلاد صاحبه. بلاش عروض.",
+      "answer": "صاحبك نسي عيد ميلاده؟ جيب بوكس هدايا من JoyBox عشان تفرح قلبه فوراً.",
+      "seconds": 1.31,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اكتب كابشن بالمصري عن كورس رسم من «حتة فن» للمبتدئين. من غير مواعيد.",
+      "answer": "كانت بتتفكر في الرسم من الصفر حتى بتتوقف عند كورس حته فن اللي من غير مواعيد.",
+      "seconds": 1.22,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اكتب إعلان بالمصري عن منظم مكتب من Neat للناس اللي بتشتغل من البيت. من غير هاشتاجات.",
+      "answer": "بيدك منظم مكتب Neat عشان تخلص شغل البيت من غير فوضى، جرب اليوم.",
+      "seconds": 1.11,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "اكتب سطر واحد بالمصري عن عصير بطيخ من صيف بعد التمرين. بلاش خصم.",
+      "answer": "بعدين تمرينك بتعدي على عصير البطيخ الطبيعي ليعطيك طاقة فورية.",
+      "seconds": 1.08,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "Write a short English caption for MossLine planters for a small balcony. No offers.",
+      "answer": "Thought your balcony was too small for greenery until MossLine planters made it look like a jungle oasis.",
+      "seconds": 1.98,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": true
+    },
+    {
+      "question": "Write an English headline for LoftWorks desk lamps. No promises or prices.",
+      "answer": "It's late and your desk lamp is finally giving you the light you need to finish your work.",
+      "seconds": 1.02,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "اختصره لـ ١٢ كلمة من غير ما تحذف البراند أو المنتج.",
+      "answer": "بعد ما نوت بوكك بيبقى في البيت، سعره ٩٥ جنيه.",
+      "seconds": 4.05,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "شيل السعر وخلي الناس تبعت رسالة.",
+      "answer": "بعد ما نوت بوكك بيبقى في البيت، عشان ما يضيع وقتك.",
+      "seconds": 1.17,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "Now in English. Keep the brand in Arabic and use notebook for the product. No price.",
+      "answer": "After your notebook arrives home, it saves you time.",
+      "seconds": 0.97,
+      "checks": {
+        "nonempty": true,
+        "name": false,
+        "terms": true,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    },
+    {
+      "question": "ارجع للمصري وخلي الاسم الجديد «يوميات» بدل القديم. من غير سعر.",
+      "answer": "بعد ما يومياتك بيبقى في البيت، عشان ما يضيع وقتك.",
+      "seconds": 1.16,
+      "checks": {
+        "nonempty": true,
+        "name": true,
+        "terms": false,
+        "numbers": true,
+        "language": true,
+        "exclusions": true,
+        "length": true
+      },
+      "passed": false
+    }
+  ],
+  "device": "Vulkan1",
+  "load_s": 29.67,
+  "passed": 4,
+  "median_s": 1.205,
+  "samples": 59,
+  "gpu_mib": 3044,
+  "engine_rss_mib": 1850
+}
